@@ -1,1 +1,1 @@
-# effective-happiness
+# Really Cool Project IDEA here
